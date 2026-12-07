@@ -1,6 +1,4 @@
-/* ==========================================
-   ESTILOS GENERALES Y RESETEO DE COLORES
-   ========================================== */
+
 * { 
   box-sizing: border-box; 
   margin: 0; 
@@ -8,27 +6,27 @@
   font-family: system-ui, sans-serif; 
 }
 
-/* Forzar siempre un fondo claro de la página en la vista externa */
+
 body { 
   background-color: #e5e7eb; 
-  color: #1e293b; /* Texto por defecto en color oscuro */
+  color: #1e293b; 
   display: flex; 
   justify-content: center; 
 }
 
-/* El contenedor de la app, forzamos su fondo para que no se hereden variaciones del sistema */
+
 .mobile-shell {
   width: 100%;
   max-width: 430px;
   min-height: 100vh;
-  background-color: #f8fafc; /* Fondo claro */
+  background-color: #f8fafc; 
   color: #1e293b; 
   display: flex;
   flex-direction: column;
   box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
 }
 
-/* Cabecera (Siempre oscura para destacar de forma premium) */
+
 .app-header {
   background-color: #1e293b !important;
   color: #ffffff !important;
@@ -51,16 +49,13 @@ body {
   border-radius: 12px; 
 }
 
-/* Contenedor del contenido */
+
 .app-content { 
   flex: 1; 
   padding: 16px; 
   padding-bottom: 80px; 
 }
 
-/* ==========================================
-   TARJETAS Y RESÚMENES (ESTÁTICOS)
-   ========================================== */
 .summary-grid { 
   display: grid; 
   grid-template-columns: 1fr 1fr; 
@@ -70,7 +65,7 @@ body {
 .stat-card { 
   padding: 18px; 
   border-radius: 14px; 
-  color: #ffffff !important; /* Forzar texto blanco */
+  color: #ffffff !important; 
   display: flex; 
   flex-direction: column; 
 }
@@ -79,9 +74,9 @@ body {
 .stat-num { font-size: 2rem; font-weight: 700; color: #ffffff !important; }
 .stat-label { font-size: 0.9rem; opacity: 0.9; color: #ffffff !important; }
 
-/* Tarjetas (Contenedor de formularios y resúmenes) */
+
 .card { 
-  background-color: #ffffff !important; /* Siempre blanco para visibilidad */
+  background-color: #ffffff !important; 
   padding: 18px; 
   border-radius: 14px; 
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04); 
@@ -89,7 +84,7 @@ body {
   border: 1px solid #e2e8f0;
 }
 .card h2 {
-  color: #1e293b !important; /* Título de la tarjeta siempre oscuro */
+  color: #1e293b !important; 
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 14px;
@@ -101,22 +96,20 @@ body {
   margin-bottom: 12px;
 }
 
-/* Listados dentro de tarjetas */
+
 .category-list { list-style: none; margin-top: 10px; }
 .category-list li { 
   display: flex; 
   justify-content: space-between; 
   padding: 8px 0; 
   border-bottom: 1px solid #f1f5f9; 
-  color: #475569 !important; /* Gris oscuro */
+  color: #475569 !important; 
 }
 .category-list li strong {
   color: #1e293b !important;
 }
 
-/* ==========================================
-   FORMULARIO (Aquí estaba el fallo de visualización)
-   ========================================== */
+
 .task-form { 
   display: flex; 
   flex-direction: column; 
@@ -124,7 +117,7 @@ body {
   margin-top: 12px; 
 }
 
-/* Etiquetas del formulario siempre en gris oscuro visible */
+
 .task-form label { 
   display: flex; 
   flex-direction: column; 
@@ -134,19 +127,19 @@ body {
   color: #334155 !important; 
 }
 
-/* Inputs, Textareas y Selects con fondo claro y texto oscuro fijado */
+
 .task-form input, 
 .task-form textarea, 
 .task-form select {
   padding: 12px; 
-  background-color: #ffffff !important; /* Fondo del input forzado a blanco */
-  color: #1e293b !important;            /* Texto del input forzado a oscuro */
+  background-color: #ffffff !important; 
+  color: #1e293b !important;            
   border: 1px solid #cbd5e1; 
   border-radius: 10px; 
   font-size: 1rem;
 }
 
-/* Focus de campos de entrada */
+
 .task-form input:focus, 
 .task-form textarea:focus, 
 .task-form select:focus {
@@ -155,15 +148,13 @@ body {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* Placeholder en color gris visible */
+
 .task-form input::placeholder, 
 .task-form textarea::placeholder {
   color: #94a3b8 !important; 
 }
 
-/* ==========================================
-   LISTADO Y ELEMENTOS DE TAREAS
-   ========================================== */
+
 .filter-bar { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 14px; }
 .pill { 
   border: 1px solid #cbd5e1; 
@@ -192,7 +183,7 @@ body {
   border: 1px solid #e2e8f0;
 }
 
-/* Forzar que el checkbox sea visible */
+
 .task-item input[type="checkbox"] {
   width: 18px;
   height: 18px;
@@ -202,7 +193,7 @@ body {
 .task-info { flex: 1; cursor: pointer; }
 .task-info h4 { 
   margin-top: 4px; 
-  color: #0f172a !important; /* Texto de la tarea oscuro */
+  color: #0f172a !important; 
   font-weight: 500;
 }
 
@@ -211,9 +202,7 @@ body {
 .tag-casa { background-color: #fef3c7 !important; color: #b45309 !important; }
 .tag-negocios { background-color: #dcfce7 !important; color: #15803d !important; }
 
-/* ==========================================
-   VISTA DE DETALLES (ESTABILIZACIÓN)
-   ========================================== */
+
 .detail-view {
   background-color: #ffffff !important;
   border: 1px solid #e2e8f0;
@@ -233,7 +222,7 @@ body {
 .status.pending { color: #d97706 !important; font-weight: 600; }
 .status.done { color: #059669 !important; font-weight: 600; }
 
-/* Botones */
+
 .btn-primary { 
   background-color: #2563eb !important; 
   color: #ffffff !important; 
@@ -267,15 +256,13 @@ body {
   padding: 24px 0;
 }
 
-/* ==========================================
-   NAVEGACIÓN INFERIOR (Fijada abajo)
-   ========================================== */
+
 .bottom-nav {
   position: fixed; 
   bottom: 0; 
   width: 100%; 
   max-width: 430px; 
-  background-color: #ffffff !important; /* Siempre blanco en tema claro */
+  background-color: #ffffff !important; 
   border-top: 1px solid #e2e8f0; 
   display: grid; 
   grid-template-columns: repeat(3, 1fr);
@@ -287,10 +274,10 @@ body {
   background: none; 
   border: none; 
   font-weight: 600; 
-  color: #64748b !important; /* Inactivo siempre gris oscuro */
+  color: #64748b !important;
   cursor: pointer; 
 }
 .bottom-nav button.active { 
-  color: #2563eb !important; /* Activo azul */
+  color: #2563eb !important; 
   border-top: 3px solid #2563eb; 
 }
